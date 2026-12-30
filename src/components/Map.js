@@ -23,9 +23,11 @@ function Map(coords) {
           ))
         }
       </Geographies>
-      <Marker coordinates={[coords.long, coords.lat]}>
-        <circle r={5} fill="#FC3D21" />
-      </Marker>
+      {coords.long !== null && coords.lat !== null && (
+        <Marker coordinates={[coords.long, coords.lat]}>
+          <circle r={5} fill="#FC3D21" />
+        </Marker>
+      )}
     </ComposableMap>
   )
 }

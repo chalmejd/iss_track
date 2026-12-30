@@ -2,7 +2,9 @@
 
 Uses Open Notify [ISS Current Location API](http://open-notify.org/Open-Notify-API/ISS-Location-Now/)
 
-Currently cannot build because of unknown issue with react-simple-maps causing "Unexpected end of json input" errors.
+Run `npm install`, then `npm start`. The position updates every 5 seconds.
+
+The position is loaded over plain `http`, so browsers will block it if the app is hosted on an `https` site such as GitHub Pages.
 
 # Getting Started with Create React App
 
